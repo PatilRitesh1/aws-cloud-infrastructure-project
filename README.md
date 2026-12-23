@@ -17,10 +17,8 @@ The project uses a custom Virtual Private Cloud (VPC), an Ubuntu EC2 instance, E
 
 ## Architecture
 
-![AWS Cloud Infrastructure Architecture](./aws-architecture.png)
-
+![AWS Cloud Infrastructure Architecture](./aws-architecture.png.png)
 The architecture demonstrates a single-instance AWS deployment using a custom VPC, public subnet, Internet Gateway, route table, security group, EC2, EBS, Nginx and CloudWatch monitoring.
-
 
 ## Technologies Used
 
