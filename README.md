@@ -150,3 +150,22 @@ This is a hands-on learning project using a single EC2 instance. It is not a pro
 MCA Student | Aspiring Cloud & DevOps Engineer
 
 GitHub: https://github.com/PatilRitesh1
+## Project Screenshots
+
+### 1. Custom VPC Configuration
+![VPC Configuration](./screenshots/01-vpc.png)
+
+### 2. Public Route Table Configuration
+![Route Table](./screenshots/02-route-table.png)
+
+### 3. Amazon EC2 Instance
+![EC2 Instance](./screenshots/03-ec2.png)
+
+### 4. Deployed Portfolio Website
+![Portfolio Website](./screenshots/04-website.png)
+
+### 5. Amazon CloudWatch Monitoring
+![CloudWatch Monitoring](./screenshots/05-cloudwatch.png)
+
+### 6. Linux Administration and Troubleshooting
+![Linux Administration](./screenshots/06-linux.png)
